@@ -51,7 +51,7 @@
     "jest": "^30.5.2",
     "prettier": "^3.9.9",
     "serverless": "^4.45.0",
-    "serverless-offline": "^14.7.4",
+    "serverless-offline": "^14.8.5",
     "supertest": "^6.3.3",
     "ts-jest": "^29.4.14",
     "ts-node": "^9.1.1",
